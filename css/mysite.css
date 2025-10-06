@@ -1,0 +1,136 @@
+body {
+    background-color: gray;
+}
+/* start nav */
+nav {
+    left: 0px;
+    width: 100%;
+    background-image: url(../images/IMG_٢٠٢٥١٠٠٦_١٢١٠٠٠.jpg);
+    /* background-color: aquamarine; */
+    background-repeat: repeat-x;
+    background-size: contain;
+    box-shadow: 1px -2px 20px gold;
+    color: whitesmoke;
+    font-weight: bold;
+    font-size: 25px;
+    text-transform: capitalize;
+    letter-spacing: 5px;
+    position: fixed;
+    top: 0px;
+    z-index: 10;
+}
+nav .logo {
+    float: left;
+}
+nav .logo p {
+    padding: 20px;
+}
+nav .nav-links {
+    float: right;
+}
+nav .nav-links {
+
+}
+nav .nav-links ul li {
+    float: left;
+    padding: 20px;
+    list-style: none;
+    font-weight: bold;
+}
+
+nav .nav-links ul li a {
+    text-decoration: none;
+    color: white;
+}
+nav .nav-links ul li:hover a {
+    background-color: gray;
+}
+/* end nav */
+/* start header */
+header {
+    position: relative;
+}
+header img {
+    width: 100%;
+    height: 800px;
+}
+/* end header */
+/* start pupg section */
+#pupg_uc {
+    margin-top: 60px;
+    background-image: url(../images/تحديث-ببجي-الجديد-4.0-1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#tableBubg {
+    opacity: 1;
+    font-weight: bold;
+}
+.varr {
+    opacity: 0.5;
+    font-weight: bold;
+    font-size: 20px;
+}
+#pupg_uc hr {
+    opacity: 0.2;
+}
+
+/* end pupg section */
+/* start pupg uc*/
+.header {
+    position: relative;
+}
+.header img {
+    width: 100%;
+}
+.varr {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 600px;
+    height: 20px;
+}
+#send_bubg {
+    text-decoration: none;
+    background-color: lightgray;
+    color: black;
+    opacity: 0.5;
+    font-weight: bold;
+
+}
+.bubgEnd {
+    width: 120px;
+    height: 20px;
+    display: inline-block;
+    text-align: center;
+}
+#sendFreeFire {
+    text-decoration: none;
+    background-color: lightgray;
+    color: black;
+    opacity: 0.5;
+    font-weight: bold;
+}
+#freefire_diamond {
+    background-image: url(../images/banner_ff.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: whitesmoke;
+}
+#freefire_diamond hr {
+    /* color: blue; */
+    opacity: 0.2;
+}
+#sendDeltaForce {
+    text-decoration: none;
+    background-color: lightgray;
+    color: black;
+    opacity: 0.5;
+    font-weight: bold;
+}
+#deltaForce {
+    background-image: url(../images/images.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: whitesmoke;
+}
